@@ -1,2 +1,7 @@
 # all-in-yard-fl
-All-In Yard FL: Florida dumpster rental directory comparing published all-in prices, days, and tonnage
+
+Static site for GitHub Pages.
+
+Live: https://jip223.github.io/all-in-yard-fl/
+
+Source is plain HTML/CSS. Pages is served from the `main` branch root.
